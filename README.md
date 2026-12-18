@@ -163,3 +163,9 @@ Free to use for personal and educational purposes.
 ---
 
 Made with ❤️ using Streamlit + Groq API
+
+## Screenshots
+
+| Upload | Results |
+|---|---|
+| <img src="https://raw.githubusercontent.com/potendlamahesh/freelacer-/main/assets/images/resume-upload.jpg" width="260"> | <img src="https://raw.githubusercontent.com/potendlamahesh/freelacer-/main/assets/images/resume-results.jpg" width="260"> |
